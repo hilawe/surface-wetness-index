@@ -75,13 +75,13 @@ figures explained, is in
 
 ## Principal Investigator
 
-Hilawe Semunegus (NOAA National Centers for Environmental Information) is the
-Principal Investigator for the project, responsible for the modern
-reimplementation, validation, and stewardship of the rebuilt record. Alan Basist
-is the original algorithm author and is credited as such in all derived
-products. The algorithm itself stands in the NOAA passive-microwave hydrology
-lineage of Norman Grody, Ralph Ferraro, and colleagues that produced the SSM/I
-hydrological product family in the 1990s.
+Hilawe Semunegus (NOAA's Center for Advanced Satellite and Environmental
+Information, CASEI) is the Principal Investigator for the project, responsible
+for the modern reimplementation, validation, and stewardship of the rebuilt
+record. Alan Basist is the original algorithm author and is credited as such in
+all derived products. The algorithm itself stands in the NOAA passive-microwave
+hydrology lineage of Norman Grody, Ralph Ferraro, and colleagues that produced
+the SSM/I hydrological product family in the 1990s.
 
 ## What is here
 
